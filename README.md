@@ -3,6 +3,8 @@
 
 # In Silico Discovery of Candidate Aza-Benzocoumarin–Indazole Molecular Glues Targeting the CTE–C-Lobe Interface of Human PINK1
 
+[![DOI](https://zenodo.org/badge/github/1505579850.svg)](https://doi.org/10.5281/zenodo.25489393)
+
 In-silico discovery and multi-modal evaluation of candidate fragment-sized allosteric molecular glues targeting the **1,954 Å³ C-terminal extension (CTE)–C-lobe regulatory latch** (`ARG337`, `MET341`, `ASP375`, `CYS377`, `TRP512`, `GLU551`; interfacial grid-point estimate `579 × 1.5³ Å³`, no buriedness filter, not directly comparable to `fpocket`/`CASTp`) of human **PINK1** (`UniProt: Q9BXM7`, residues `115–581`).
 
 ---
