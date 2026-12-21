@@ -1,0 +1,31 @@
+# Auto-detect text files and normalize line endings to LF in the repository
+* text=auto eol=lf
+
+# Force LF for shell scripts, Python, and structured scientific text formats
+*.sh text eol=lf
+*.py text eol=lf
+*.ipynb text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.cff text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.pdb text eol=lf
+*.cif text eol=lf
+*.sdf text eol=lf
+*.mol2 text eol=lf
+*.pml text eol=lf
+
+# Force CRLF for Windows batch/PowerShell scripts if added later
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+# Mark binary assets (PyMOL sessions, images, archives) so Git never alters bytes
+*.pse binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.zip binary
+*.gz binary

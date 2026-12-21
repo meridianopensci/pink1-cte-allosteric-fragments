@@ -1,0 +1,5 @@
+ligand,stage,ligand_heavy_rmsd_A,clashes_lt_2.2A,min_heavy_dist_A,arg337_polar_min_A,glu551_polar_min_A,glu551_ca_cd_A,cys377_sg_to_ligC_min_A,trp512_min_A,hydrophobic_contacts_4.2A,hydrophobic_res
+CID_13698516,before,0.268,0,2.343,2.732,2.891,3.944,5.305,6.372,41,"337,338,341,549,551,552"
+CID_13698516,after,0.268,1,2.064,3.479,2.511,3.841,5.152,6.37,39,"337,338,341,549,551,552"
+CID_5396150,before,0.227,0,2.803,2.803,3.438,3.944,3.531,6.259,37,"337,338,341,375,377,551"
+CID_5396150,after,0.227,0,2.861,2.863,3.188,3.86,3.426,6.667,30,"337,338,375,377,551"

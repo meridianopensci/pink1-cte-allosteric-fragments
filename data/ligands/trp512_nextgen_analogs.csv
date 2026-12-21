@@ -1,0 +1,13 @@
+Name,Parent,Core_Type,TRP512_Vector,SMILES,InChIKey,MW,cLogP,TPSA,HBD,HBA,Fsp3,PAINS,Brenk_Alerts
+BC_Ind_Lac_C3_cPr,BC_Ind_N9,Aza-phenanthridinone (lactam),Indazole C3-cyclopropyl (N5-NH),O=c1[nH]c2cc3[nH]nc(C4CC4)c3cc2c2ccncc12,ZKXCVSFDHGFKSV-UHFFFAOYSA-N,276.3,2.83,74.43,2,3,0.188,0,Polycyclic_aromatic_hydrocarbon_3
+BC_Ind_Lac_C3_CH2cPr,BC_Ind_N9,Aza-phenanthridinone (lactam),Indazole C3-cyclopropylmethyl (N5-NH),O=c1[nH]c2cc3[nH]nc(CC4CC4)c3cc2c2ccncc12,IIUOVYTVNUDJMX-UHFFFAOYSA-N,290.33,2.91,74.43,2,3,0.235,0,Polycyclic_aromatic_hydrocarbon_3
+BC_Ind_Lac_C3_Oxet,BC_Ind_N9,Aza-phenanthridinone (lactam),Indazole C3-(oxetan-3-yl) (N5-NH),O=c1[nH]c2cc3[nH]nc(C4COC4)c3cc2c2ccncc12,YTWBHKQJCIDNJT-UHFFFAOYSA-N,292.3,2.07,83.66,2,4,0.188,0,Polycyclic_aromatic_hydrocarbon_3
+BC_Ind_Lac_C3_THP,BC_Ind_N9,Aza-phenanthridinone (lactam),Indazole C3-(THP-4-yl) (N5-NH),O=c1[nH]c2cc3[nH]nc(C4CCOCC4)c3cc2c2ccncc12,JSWRLQJOKVBNSQ-UHFFFAOYSA-N,320.35,2.85,83.66,2,4,0.278,0,Polycyclic_aromatic_hydrocarbon_3
+BC_Ind_NMeLac_C3_THP,BC_Ind_N9,N5-Me-aza-phenanthridinone (lactam),Indazole C3-(THP-4-yl) (N5-Me),Cn1c(=O)c2cnccc2c2cc3c(C4CCOCC4)n[nH]c3cc21,YAJDLZFZOUPZAD-UHFFFAOYSA-N,334.38,2.86,72.8,1,4,0.316,0,Polycyclic_aromatic_hydrocarbon_3
+BC_Ind_NMeLac_C3_AcPip,BC_Ind_N9,N5-Me-aza-phenanthridinone (lactam),Indazole C3-(N-Ac-piperidin-4-yl) (N5-Me),CC(=O)N1CCC(c2n[nH]c3cc4c(cc23)c2ccncc2c(=O)n4C)CC1,LNIKYDCRLWRWCO-UHFFFAOYSA-N,375.43,2.69,83.88,1,4,0.333,0,Polycyclic_aromatic_hydrocarbon_3
+BC_ImPy_Lac_C2_cPr,BC_ImPy_N9,ImPy-aza-phenanthridinone (lactam),ImPy C2-cyclopropyl (N5-NH),O=c1[nH]c2cc3nc(C4CC4)cn3cc2c2ccncc12,ICTXWYPQOICFSD-UHFFFAOYSA-N,276.3,2.6,63.05,1,3,0.188,0,Polycyclic_aromatic_hydrocarbon_3
+BC_ImPy_Lac_C2_THP,BC_ImPy_N9,ImPy-aza-phenanthridinone (lactam),ImPy C2-(THP-4-yl) (N5-NH),O=c1[nH]c2cc3nc(C4CCOCC4)cn3cc2c2ccncc12,OIWUHOUEMFHTSI-UHFFFAOYSA-N,320.35,2.62,72.28,1,4,0.278,0,Polycyclic_aromatic_hydrocarbon_3
+BC_ImPy_NMeLac_C3_MorphCO,BC_ImPy_N9,N5-Me-ImPy-aza-phenanthridinone (lactam),ImPy C3-(morpholino-4-carbonyl) (N5-Me),Cn1c(=O)c2cnccc2c2cc3ncc(C(=O)N4CCOCC4)n3cc21,WFAKDHDTYYCZKO-UHFFFAOYSA-N,363.38,1.21,81.73,0,5,0.263,0,Polycyclic_aromatic_hydrocarbon_3
+CID5396150_Lac_C8_THP,CID_5396150,"1,3-DiOH-phenanthridinone (lactam)",Distal C8-(THP-4-yl) (N5-NH),O=c1[nH]c2cc(O)cc(O)c2c2ccc(C3CCOCC3)cc12,KARZHMRISIHYPF-UHFFFAOYSA-N,311.34,2.99,82.55,3,4,0.278,0,Polycyclic_aromatic_hydrocarbon_3
+BC_Ind_Chr_CH2cPr,BC_Ind_N9,Ring-truncated chromone hop,C2-cyclopropylmethyl,O=c1cc(CC2CC2)oc2cc3[nH]ncc3cc12,AFEWKKMMOJAGFR-UHFFFAOYSA-N,240.26,2.62,58.89,1,3,0.286,0,None
+CID5396150_Chr_THP,CID_5396150,Ring-truncated chromone hop,C2-(THP-4-yl),O=c1cc(C2CCOCC2)oc2cc(O)cc(O)c12,KCYGGAFOTKOFKK-UHFFFAOYSA-N,262.26,2.1,79.9,2,5,0.357,0,None

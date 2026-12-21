@@ -1,0 +1,7 @@
+Name,Parent,Core_Type,TRP512_Vector,lig_rmsd_A,before_clashes,after_clashes,before_arg337_A,after_arg337_A,before_glu551_A,after_glu551_A,after_cys377_sg_A,before_trp512_indole_A,after_trp512_indole_A,TRP512_lt_4A,GBn2_PE_kJ_mol_UNCALIBRATED
+BC_Ind_N9,BC_Ind_N9,Parent,Parent (Vina AF_CTE),0.942,0,0,4.178,3.947,3.123,3.214,4.644,6.844,6.927,False,-75418.8
+BC_ImPy_N9,BC_ImPy_N9,Parent,Parent (Vina AF_CTE),0.611,0,0,3.109,2.931,3.095,3.748,4.616,5.777,5.781,False,-75438.3
+BC_Bzt_N9,BC_Bzt_N9,Parent,Parent (Vina AF_CTE),0.801,0,0,4.118,4.094,3.102,3.074,4.567,6.882,6.749,False,-75368.7
+CID_5396150,CID_5396150,Parent,Parent (Vina AF_CTE),0.726,0,0,4.636,4.907,7.436,7.835,4.235,6.827,7.005,False,-75466.1
+Urolithin_A,Urolithin_A,Parent,Parent (Vina AF_CTE),0.537,0,0,3.023,3.315,2.698,3.37,4.691,5.391,5.472,False,-75464.4
+CID_13698516,CID_13698516,Parent,Parent (Vina AF_CTE),0.561,0,0,4.52,4.351,4.335,4.856,4.095,7.263,7.355,False,-75380.0

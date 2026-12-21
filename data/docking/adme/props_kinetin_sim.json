@@ -1,0 +1,281 @@
+{
+  "PropertyTable": {
+    "Properties": [
+      {
+        "CID": 3830,
+        "MolecularWeight": "215.21",
+        "ConnectivitySMILES": "C1=COC(=C1)CNC2=NC=NC3=C2NC=N3",
+        "XLogP": 1,
+        "TPSA": 79.6,
+        "HBondDonorCount": 2,
+        "HBondAcceptorCount": 5,
+        "RotatableBondCount": 3,
+        "Title": "Kinetin"
+      },
+      {
+        "CID": 221107,
+        "MolecularWeight": "229.24",
+        "ConnectivitySMILES": "CN1C=NC2=C(N=CN=C21)NCC3=CC=CO3",
+        "XLogP": 1.2,
+        "TPSA": 68.8,
+        "HBondDonorCount": 1,
+        "HBondAcceptorCount": 5,
+        "RotatableBondCount": 3,
+        "Title": "N-(furan-2-ylmethyl)-9-methylpurin-6-amine"
+      },
+      {
+        "CID": 5037694,
+        "MolecularWeight": "249.65",
+        "ConnectivitySMILES": "C1=COC(=C1)CNC2=NC(=NC3=C2NC=N3)Cl",
+        "XLogP": 2,
+        "TPSA": 79.6,
+        "HBondDonorCount": 2,
+        "HBondAcceptorCount": 5,
+        "RotatableBondCount": 3,
+        "Title": "2-chloro-N-((furan-2-yl)methyl)-7H-purin-6-amine"
+      },
+      {
+        "CID": 11229946,
+        "MolecularWeight": "229.24",
+        "ConnectivitySMILES": "CCN1C(=NC2=C(N=CN=C21)N)C3=CC=CO3",
+        "XLogP": 0.8,
+        "TPSA": 82.8,
+        "HBondDonorCount": 1,
+        "HBondAcceptorCount": 5,
+        "RotatableBondCount": 2,
+        "Title": "9-Ethyl-8-furyl-adenine"
+      },
+      {
+        "CID": 76324476,
+        "MolecularWeight": "215.21",
+        "ConnectivitySMILES": "CN1C(=NC2=C(N=CN=C21)N)C3=CC=CO3",
+        "XLogP": 0.5,
+        "TPSA": 82.8,
+        "HBondDonorCount": 1,
+        "HBondAcceptorCount": 5,
+        "RotatableBondCount": 1,
+        "Title": "8-(furan-2-yl)-9-methyl-9H-purin-6-amine"
+      },
+      {
+        "CID": 76331702,
+        "MolecularWeight": "243.26",
+        "ConnectivitySMILES": "CCCN1C(=NC2=C(N=CN=C21)N)C3=CC=CO3",
+        "XLogP": 1.3,
+        "TPSA": 82.8,
+        "HBondDonorCount": 1,
+        "HBondAcceptorCount": 5,
+        "RotatableBondCount": 3,
+        "Title": "8-(Furan-2-yl)-9-propylpurin-6-amine"
+      },
+      {
+        "CID": 76335303,
+        "MolecularWeight": "259.26",
+        "ConnectivitySMILES": "C1=COC(=C1)C2=NC3=C(N=CN=C3N2CCCO)N",
+        "XLogP": 0.1,
+        "TPSA": 103,
+        "HBondDonorCount": 2,
+        "HBondAcceptorCount": 6,
+        "RotatableBondCount": 4,
+        "Title": "3-[6-Amino-8-(furan-2-yl)purin-9-yl]propan-1-ol"
+      },
+      {
+        "CID": 76335305,
+        "MolecularWeight": "245.24",
+        "ConnectivitySMILES": "C1=COC(=C1)C2=NC3=C(N=CN=C3N2CCO)N",
+        "XLogP": -0.3,
+        "TPSA": 103,
+        "HBondDonorCount": 2,
+        "HBondAcceptorCount": 6,
+        "RotatableBondCount": 3,
+        "Title": "2-[6-Amino-8-(furan-2-yl)purin-9-yl]ethanol"
+      },
+      {
+        "CID": 135512738,
+        "MolecularWeight": "282.30",
+        "ConnectivitySMILES": "CCCCC1=NC2=C(C3=NC(=NN13)C4=CC=CO4)NC=N2",
+        "XLogP": 2.5,
+        "TPSA": 84.9,
+        "HBondDonorCount": 1,
+        "HBondAcceptorCount": 5,
+        "RotatableBondCount": 4,
+        "Title": "5-Butyl-8-furan-2-yl-3H-[1,2,4]triazolo[5,1-i]purine"
+      },
+      {
+        "CID": 13698516,
+        "MolecularWeight": "257.29",
+        "ConnectivitySMILES": "CC(C)N1C=NC2=C(N=CN=C21)NCC3=CC=CO3",
+        "XLogP": 1.7,
+        "TPSA": 68.8,
+        "HBondDonorCount": 1,
+        "HBondAcceptorCount": 5,
+        "RotatableBondCount": 4,
+        "Title": "Furan-2-ylmethyl-(9-isopropyl-9H-purin-6-yl)-amine"
+      },
+      {
+        "CID": 53237485,
+        "MolecularWeight": "285.30",
+        "ConnectivitySMILES": "C1CC(OC1)N2C=NC3=C(N=CN=C32)NCC4=CC=CO4",
+        "XLogP": 1.4,
+        "TPSA": 78,
+        "HBondDonorCount": 1,
+        "HBondAcceptorCount": 6,
+        "RotatableBondCount": 4,
+        "Title": "6-Furfurylamino-9-tetrahydrofuran-2-ylpurine"
+      },
+      {
+        "CID": 126651310,
+        "MolecularWeight": "319.74",
+        "ConnectivitySMILES": "C1CC(OC1)N2C=NC3=C(N=C(N=C32)Cl)NCC4=CC=CO4",
+        "XLogP": 2.3,
+        "TPSA": 78,
+        "HBondDonorCount": 1,
+        "HBondAcceptorCount": 6,
+        "RotatableBondCount": 4,
+        "Title": "Schembl29664960"
+      },
+      {
+        "CID": 134480731,
+        "MolecularWeight": "248.67",
+        "ConnectivitySMILES": "C1=COC(=C1)CNC2=NC(=NC3=C2NC=C3)Cl",
+        "XLogP": 2.3,
+        "TPSA": 66.7,
+        "HBondDonorCount": 2,
+        "HBondAcceptorCount": 4,
+        "RotatableBondCount": 3,
+        "Title": "2-chloro-N-(furan-2-ylmethyl)-5H-pyrrolo[3,2-d]pyrimidin-4-amine"
+      },
+      {
+        "CID": 134480825,
+        "MolecularWeight": "214.22",
+        "ConnectivitySMILES": "C1=COC(=C1)CNC2=NC=NC3=C2NC=C3",
+        "XLogP": 1.3,
+        "TPSA": 66.7,
+        "HBondDonorCount": 2,
+        "HBondAcceptorCount": 4,
+        "RotatableBondCount": 3,
+        "Title": "N-(furan-2-ylmethyl)-5H-pyrrolo[3,2-d]pyrimidin-4-amine"
+      },
+      {
+        "CID": 22620828,
+        "MolecularWeight": "215.21",
+        "ConnectivitySMILES": "C1=COC(=C1)CC2=NC(=C3C(=N2)N=CN3)N",
+        "XLogP": 0.8,
+        "TPSA": 93.6,
+        "HBondDonorCount": 2,
+        "HBondAcceptorCount": 5,
+        "RotatableBondCount": 2,
+        "Title": "Furfuryl adenine"
+      },
+      {
+        "CID": 3420363,
+        "MolecularWeight": "245.24",
+        "ConnectivitySMILES": "C1=COC(=C1)CNC2=NC(=NC3=C2NC=N3)NN",
+        "XLogP": 0.6,
+        "TPSA": 118,
+        "HBondDonorCount": 4,
+        "HBondAcceptorCount": 7,
+        "RotatableBondCount": 4,
+        "Title": "N-(furan-2-ylmethyl)-2-hydrazinyl-7H-purin-6-amine"
+      },
+      {
+        "CID": 46903594,
+        "MolecularWeight": "287.32",
+        "ConnectivitySMILES": "COC1=NC=NC2=C1N=CN2CCCNCC3=CC=CO3",
+        "XLogP": 1,
+        "TPSA": 78,
+        "HBondDonorCount": 1,
+        "HBondAcceptorCount": 6,
+        "RotatableBondCount": 7,
+        "Title": "N-(furan-2-ylmethyl)-3-(6-methoxypurin-9-yl)propan-1-amine"
+      },
+      {
+        "CID": 162653706,
+        "MolecularWeight": "248.67",
+        "ConnectivitySMILES": "C1=COC(=C1)CNC2=C3C(=CC(=N2)Cl)NC=N3",
+        "XLogP": 2.3,
+        "TPSA": 66.7,
+        "HBondDonorCount": 2,
+        "HBondAcceptorCount": 4,
+        "RotatableBondCount": 3,
+        "Title": "6-chloro-N-(furan-2-ylmethyl)-1H-imidazo[4,5-c]pyridin-4-amine"
+      },
+      {
+        "CID": 586787,
+        "MolecularWeight": "304.33",
+        "ConnectivitySMILES": "C1=COC(=C1)CNC(=O)CSC2=NC3=NC=NC(=C3N2)N",
+        "XLogP": 0.5,
+        "TPSA": 148,
+        "HBondDonorCount": 3,
+        "HBondAcceptorCount": 7,
+        "RotatableBondCount": 5,
+        "Title": "2-(6-Amino-9H-purin-8-ylsulfanyl)-N-furan-2-ylmethyl-acetamide"
+      },
+      {
+        "CID": 10632313,
+        "MolecularWeight": "212.21",
+        "ConnectivitySMILES": "C1=COC(=C1)C=CC2=C3C(=NC=N2)N=CN3",
+        "XLogP": 1.5,
+        "TPSA": 67.6,
+        "HBondDonorCount": 1,
+        "HBondAcceptorCount": 4,
+        "RotatableBondCount": 2,
+        "Title": "6-[(E)-2-(furan-2-yl)ethenyl]-7H-purine"
+      },
+      {
+        "CID": 53319037,
+        "MolecularWeight": "372.4",
+        "ConnectivitySMILES": "CCCCCNC1=NC2=C(C(=N1)N(C)CC3=CC=CO3)N=CN2CC(=O)O",
+        "XLogP": 2.9,
+        "TPSA": 109,
+        "HBondDonorCount": 2,
+        "HBondAcceptorCount": 8,
+        "RotatableBondCount": 10,
+        "Title": "2-(6-((furan-2-ylmethyl)(methyl)amino)-2-(pentylamino)-9H-purin-9-yl)acetic acid"
+      },
+      {
+        "CID": 85740309,
+        "MolecularWeight": "214.22",
+        "ConnectivitySMILES": "C1=COC(=C1)CNC2=NC=CC3=C2N=CN3",
+        "XLogP": 1.3,
+        "TPSA": 66.7,
+        "HBondDonorCount": 2,
+        "HBondAcceptorCount": 4,
+        "RotatableBondCount": 3,
+        "Title": "N-(2-Furanylmethyl)-3H-imidazo[4,5-c]pyridin-4-amine"
+      },
+      {
+        "CID": 85787505,
+        "MolecularWeight": "214.22",
+        "ConnectivitySMILES": "C1=COC(=C1)CNC2=C3C(=NC=C2)N=CN3",
+        "XLogP": 1.3,
+        "TPSA": 66.7,
+        "HBondDonorCount": 2,
+        "HBondAcceptorCount": 4,
+        "RotatableBondCount": 3,
+        "Title": "N-(2-Furanylmethyl)-3H-imidazo[4,5-b]pyridin-7-amine"
+      },
+      {
+        "CID": 117629087,
+        "MolecularWeight": "233.20",
+        "ConnectivitySMILES": "C1=COC(=C1)CNC2=NC(=NC3=C2NC=N3)F",
+        "XLogP": 1.4,
+        "TPSA": 79.6,
+        "HBondDonorCount": 2,
+        "HBondAcceptorCount": 6,
+        "RotatableBondCount": 3,
+        "Title": "CHEMBL6174344"
+      },
+      {
+        "CID": 134480974,
+        "MolecularWeight": "248.67",
+        "ConnectivitySMILES": "C1=COC(=C1)CNC2=CC(=NC3=C2NC=N3)Cl",
+        "XLogP": 2.3,
+        "TPSA": 66.7,
+        "HBondDonorCount": 2,
+        "HBondAcceptorCount": 4,
+        "RotatableBondCount": 3,
+        "Title": "5-chloro-N-(furan-2-ylmethyl)-1H-imidazo[4,5-b]pyridin-7-amine"
+      }
+    ]
+  }
+}

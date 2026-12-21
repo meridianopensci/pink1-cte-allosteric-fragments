@@ -1,0 +1,6 @@
+ligand,peak_rupture_pN,unbinding_work_kcal_mol,GLU551_break_ps,ARG337_break_ps,breaking_order,GLU551_bound_t0,ARG337_bound_t0
+CID_5396150,1088.5,244.2,NA,9,NA,False,True
+CID_13698516,944.3,223.8,4,2,ARG337_first,True,True
+BC_Ind_N9,1086.2,268.09,NA,NA,NA,False,False
+BC_ImPy_N9,1060.9,256.34,NA,11,NA,False,True
+Urolithin_A,907.6,203.87,10,6,ARG337_first,True,True

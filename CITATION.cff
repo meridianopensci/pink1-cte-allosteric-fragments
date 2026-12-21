@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "In Silico Discovery of Candidate Aza-Benzocoumarin–Indazole Molecular Glues Targeting the CTE–C-Lobe Interface of Human PINK1"
+version: "1.0.0"
+date-released: "2026-12-18"
+type: software
+authors:
+  - family-names: "Coyle"
+    given-names: "Albert"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - "Parkinson's disease"
+  - PINK1
+  - mitophagy
+  - neurodegeneration
+  - kinase
+  - molecular glue
+  - allosteric modulator
+  - drug discovery
+  - structure-based drug design
+  - AlphaFold
+  - Boltz-2
+  - molecular dynamics
+  - computational chemistry
+  - open science

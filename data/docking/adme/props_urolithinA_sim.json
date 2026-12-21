@@ -1,0 +1,281 @@
+{
+  "PropertyTable": {
+    "Properties": [
+      {
+        "CID": 5281855,
+        "MolecularWeight": "302.19",
+        "ConnectivitySMILES": "C1=C2C3=C(C(=C1O)O)OC(=O)C4=CC(=C(C(=C43)OC2=O)O)O",
+        "XLogP": 1.1,
+        "TPSA": 134,
+        "HBondDonorCount": 4,
+        "HBondAcceptorCount": 8,
+        "RotatableBondCount": 0,
+        "Title": "Ellagic Acid"
+      },
+      {
+        "CID": 5488186,
+        "MolecularWeight": "228.20",
+        "ConnectivitySMILES": "C1=CC2=C(C=C1O)C(=O)OC3=C2C=CC(=C3)O",
+        "XLogP": 2.3,
+        "TPSA": 66.8,
+        "HBondDonorCount": 2,
+        "HBondAcceptorCount": 4,
+        "RotatableBondCount": 0,
+        "Title": "Urolithin A"
+      },
+      {
+        "CID": 5359485,
+        "MolecularWeight": "258.23",
+        "ConnectivitySMILES": "CC1=CC(=CC2=C1C3=C(C(=CC(=C3)O)O)C(=O)O2)O",
+        "XLogP": 2.9,
+        "TPSA": 87,
+        "HBondDonorCount": 3,
+        "HBondAcceptorCount": 5,
+        "RotatableBondCount": 0,
+        "Title": "Alternariol"
+      },
+      {
+        "CID": 5360741,
+        "MolecularWeight": "272.25",
+        "ConnectivitySMILES": "CC1=CC(=CC2=C1C3=C(C(=CC(=C3)OC)O)C(=O)O2)O",
+        "XLogP": 3.2,
+        "TPSA": 76,
+        "HBondDonorCount": 2,
+        "HBondAcceptorCount": 5,
+        "RotatableBondCount": 1,
+        "Title": "Alternariol monomethyl ether"
+      },
+      {
+        "CID": 5380406,
+        "MolecularWeight": "212.20",
+        "ConnectivitySMILES": "C1=CC=C2C(=C1)C3=C(C=C(C=C3)O)OC2=O",
+        "XLogP": 2.7,
+        "TPSA": 46.5,
+        "HBondDonorCount": 1,
+        "HBondAcceptorCount": 3,
+        "RotatableBondCount": 0,
+        "Title": "Urolithin B"
+      },
+      {
+        "CID": 99613,
+        "MolecularWeight": "318.28",
+        "ConnectivitySMILES": "CC1=CC(=CC(=C1C(=O)OC2=CC(=C(C(=C2)C)C(=O)O)O)O)O",
+        "XLogP": 3.6,
+        "TPSA": 124,
+        "HBondDonorCount": 4,
+        "HBondAcceptorCount": 7,
+        "RotatableBondCount": 4,
+        "Title": "Lecanoric Acid"
+      },
+      {
+        "CID": 3383,
+        "MolecularWeight": "332.3",
+        "ConnectivitySMILES": "C1=CC=C(C(=C1)C2=C3C=CC(=O)C=C3OC4=C2C=CC(=C4)O)C(=O)O",
+        "XLogP": 2.4,
+        "TPSA": 83.8,
+        "HBondDonorCount": 2,
+        "HBondAcceptorCount": 5,
+        "RotatableBondCount": 2,
+        "Title": "2-(6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid"
+      },
+      {
+        "CID": 68205,
+        "MolecularWeight": "334.3",
+        "ConnectivitySMILES": "C1=CC=C(C(=C1)C2C3=C(C=C(C=C3)O)OC4=C2C=CC(=C4)O)C(=O)O",
+        "XLogP": 3.7,
+        "TPSA": 87,
+        "HBondDonorCount": 3,
+        "HBondAcceptorCount": 5,
+        "RotatableBondCount": 2,
+        "Title": "Fluorescin"
+      },
+      {
+        "CID": 5281635,
+        "MolecularWeight": "244.20",
+        "ConnectivitySMILES": "C1=CC2=C(C=C1O)C(=O)C3=C(C=C(C=C3O2)O)O",
+        "XLogP": 2.4,
+        "TPSA": 87,
+        "HBondDonorCount": 3,
+        "HBondAcceptorCount": 5,
+        "RotatableBondCount": 0,
+        "Title": "1,3,7-Trihydroxyxanthone"
+      },
+      {
+        "CID": 9950486,
+        "MolecularWeight": "354.4",
+        "ConnectivitySMILES": "CCCCCCC(C)(C)C1=CC(=C2C(=C1)OC(=O)C3=C2C=C(C=C3)O)O",
+        "XLogP": 6.7,
+        "TPSA": 66.8,
+        "HBondDonorCount": 2,
+        "HBondAcceptorCount": 4,
+        "RotatableBondCount": 6,
+        "Title": "AM-1714"
+      },
+      {
+        "CID": 3081990,
+        "MolecularWeight": "354.4",
+        "ConnectivitySMILES": "CCCCCC1=CC2=C(C3=C(C=CC(=C3)C)C(O2)(C)C)C(=C1C(=O)O)O",
+        "XLogP": 6.2,
+        "TPSA": 66.8,
+        "HBondDonorCount": 2,
+        "HBondAcceptorCount": 4,
+        "RotatableBondCount": 5,
+        "Title": "Cannabinolic acid"
+      },
+      {
+        "CID": 13915428,
+        "MolecularWeight": "316.22",
+        "ConnectivitySMILES": "COC1=C(C=C2C3=C1OC(=O)C4=CC(=C(C(=C43)OC2=O)O)O)O",
+        "XLogP": 1.4,
+        "TPSA": 123,
+        "HBondDonorCount": 3,
+        "HBondAcceptorCount": 8,
+        "RotatableBondCount": 1,
+        "Title": "3-O-Methylellagic acid"
+      },
+      {
+        "CID": 60198001,
+        "MolecularWeight": "244.20",
+        "ConnectivitySMILES": "C1=CC2=C(C=C1O)OC(=O)C3=CC(=C(C=C23)O)O",
+        "XLogP": 2,
+        "TPSA": 87,
+        "HBondDonorCount": 3,
+        "HBondAcceptorCount": 5,
+        "RotatableBondCount": 0,
+        "Title": "Urolithin C"
+      },
+      {
+        "CID": 5482042,
+        "MolecularWeight": "260.20",
+        "ConnectivitySMILES": "C1=CC(=C(C2=C1C3=CC(=C(C=C3C(=O)O2)O)O)O)O",
+        "XLogP": 1.6,
+        "TPSA": 107,
+        "HBondDonorCount": 4,
+        "HBondAcceptorCount": 6,
+        "RotatableBondCount": 0,
+        "Title": "6H-Dibenzo(b,d)pyran-6-one, 3,4,8,9-tetrahydroxy-"
+      },
+      {
+        "CID": 5281657,
+        "MolecularWeight": "258.23",
+        "ConnectivitySMILES": "CC1=CC(=CC2=C1C(=O)C3=C(C=C(C=C3O2)O)O)O",
+        "XLogP": 2.8,
+        "TPSA": 87,
+        "HBondDonorCount": 3,
+        "HBondAcceptorCount": 5,
+        "RotatableBondCount": 0,
+        "Title": "Norlichexanthone"
+      },
+      {
+        "CID": 12306720,
+        "MolecularWeight": "430.5",
+        "ConnectivitySMILES": "CCCCCC1=C(C(=CC(=C1)O)O)C(=O)OC2=CC(=C(C(=C2)O)C(=O)O)CCCCC",
+        "XLogP": 7.7,
+        "TPSA": 124,
+        "HBondDonorCount": 4,
+        "HBondAcceptorCount": 7,
+        "RotatableBondCount": 12,
+        "Title": "Anziaic acid"
+      },
+      {
+        "CID": 11268660,
+        "MolecularWeight": "368.5",
+        "ConnectivitySMILES": "CCCCCCC(C)(C)C1=CC(=C2C(=C1)OC(=O)C3=C2C=C(C=C3)OC)O",
+        "XLogP": 7,
+        "TPSA": 55.8,
+        "HBondDonorCount": 1,
+        "HBondAcceptorCount": 4,
+        "RotatableBondCount": 7,
+        "Title": "AM-1710"
+      },
+      {
+        "CID": 682195,
+        "MolecularWeight": "226.23",
+        "ConnectivitySMILES": "COC1=CC2=C(C=C1)C3=CC=CC=C3C(=O)O2",
+        "XLogP": 3,
+        "TPSA": 35.5,
+        "HBondDonorCount": 0,
+        "HBondAcceptorCount": 3,
+        "RotatableBondCount": 1,
+        "Title": "3-methoxy-6H-benzo[c]chromen-6-one"
+      },
+      {
+        "CID": 23786300,
+        "MolecularWeight": "274.27",
+        "ConnectivitySMILES": "CC1=CC(=CC(=C1)OC2=CC(=C(C(=C2)C)C(=O)O)O)O",
+        "XLogP": 3.5,
+        "TPSA": 87,
+        "HBondDonorCount": 3,
+        "HBondAcceptorCount": 5,
+        "RotatableBondCount": 3,
+        "Title": "2-Hydroxy-4-(3-hydroxy-5-methylphenoxy)-6-methylbenzoic acid"
+      },
+      {
+        "CID": 18504424,
+        "MolecularWeight": "276.20",
+        "ConnectivitySMILES": "C1=CC(=C(C2=C1C3=C(C(=C(C=C3C(=O)O2)O)O)O)O)O",
+        "XLogP": 1.3,
+        "TPSA": 127,
+        "HBondDonorCount": 5,
+        "HBondAcceptorCount": 7,
+        "RotatableBondCount": 0,
+        "Title": "3,4,8,9,10-Pentahydroxydibenzo(b,d)pyran-6-one"
+      },
+      {
+        "CID": 10082995,
+        "MolecularWeight": "240.25",
+        "ConnectivitySMILES": "CC1=C2C3=C(C(=C(C=C3)O)C)OC(=O)C2=CC=C1",
+        "XLogP": 3.4,
+        "TPSA": 46.5,
+        "HBondDonorCount": 1,
+        "HBondAcceptorCount": 3,
+        "RotatableBondCount": 0,
+        "Title": "3-hydroxy-4,10-dimethyl-6H-benzo[c]chromen-6-one"
+      },
+      {
+        "CID": 10331951,
+        "MolecularWeight": "242.23",
+        "ConnectivitySMILES": "CC1=C(C=CC2=C1OC(=O)C3=C2C=CC(=C3)O)O",
+        "XLogP": 2.7,
+        "TPSA": 66.8,
+        "HBondDonorCount": 2,
+        "HBondAcceptorCount": 4,
+        "RotatableBondCount": 0,
+        "Title": "3,8-dihydroxy-4-methyl-6H-benzo[c]chromen-6-one"
+      },
+      {
+        "CID": 10399376,
+        "MolecularWeight": "240.25",
+        "ConnectivitySMILES": "CC1=C2C(=CC=C1)C3=C(C(=C(C=C3)O)C)OC2=O",
+        "XLogP": 3.4,
+        "TPSA": 46.5,
+        "HBondDonorCount": 1,
+        "HBondAcceptorCount": 3,
+        "RotatableBondCount": 0,
+        "Title": "3-hydroxy-4,7-dimethyl-6H-benzo[c]chromen-6-one"
+      },
+      {
+        "CID": 44408971,
+        "MolecularWeight": "242.23",
+        "ConnectivitySMILES": "CC1=C(C=CC2=C1C(=O)OC3=C2C=CC(=C3)O)O",
+        "XLogP": 2.7,
+        "TPSA": 66.8,
+        "HBondDonorCount": 2,
+        "HBondAcceptorCount": 4,
+        "RotatableBondCount": 0,
+        "Title": "3,8-dihydroxy-7-methyl-6H-benzo[c]chromen-6-one"
+      },
+      {
+        "CID": 5396150,
+        "MolecularWeight": "228.20",
+        "ConnectivitySMILES": "C1=CC=C2C(=C1)C3=C(C=C(C=C3OC2=O)O)O",
+        "XLogP": 2.3,
+        "TPSA": 66.8,
+        "HBondDonorCount": 2,
+        "HBondAcceptorCount": 4,
+        "RotatableBondCount": 0,
+        "Title": "1,3-dihydroxy-6H-benzo[c]chromen-6-one"
+      }
+    ]
+  }
+}

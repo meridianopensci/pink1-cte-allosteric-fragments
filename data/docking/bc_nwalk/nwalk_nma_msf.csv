@@ -1,0 +1,4 @@
+system,n_nodes,cte_gnm10_msf,cte_gnm10_damping_pct,cte_anm20_msf,cte_anm20_damping_pct,core_anm20_msf
+Apo,467,0.020871,0.0,0.091415,0.0,0.847034
+BC_Ind_N9,485,0.018466,11.52,0.074106,18.93,0.821922
+BC_Ind_N7,485,0.018812,9.87,0.074203,18.83,0.823404

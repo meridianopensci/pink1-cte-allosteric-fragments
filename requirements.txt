@@ -1,0 +1,17 @@
+# Tested CPU environment (Python 3.13.2):
+# rdkit==2026.9.3, openmm==8.6.1, biopython==1.88,
+# scipy==1.18.1, pandas==3.1.2, numpy==2.5.5
+rdkit>=2023.9,<2028.0
+openmm>=8.0,<9.0
+biopython>=1.81,<2.0
+scipy>=1.11,<2.0
+pandas>=2.0,<4.0
+matplotlib>=3.7,<4.0
+numpy>=1.24,<3.0
+# Orthogonal Vina ligand/receptor prep (`scripts/run_vina_benchmark.py` also requires
+# `pdbfixer` [e.g. `conda install -c conda-forge pdbfixer` or
+# `pip install git+https://github.com/openmm/pdbfixer.git`] and the `vina` binary on PATH or `VINA_BIN`):
+meeko>=0.5,<1.0
+gemmi>=0.6,<1.0
+# Optional protonation enumeration used in unshipped prototype follow-up (Report 15, Section 3):
+# dimorphite_dl

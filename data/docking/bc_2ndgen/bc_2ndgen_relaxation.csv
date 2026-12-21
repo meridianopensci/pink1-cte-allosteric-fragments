@@ -1,0 +1,4 @@
+Name,lig_rmsd_A,before_clashes_lt_2.2A,before_min_heavy_dist_A,before_arg337_polar_min_A,before_glu551_polar_min_A,before_cys377_sg_to_ligC_min_A,after_clashes_lt_2.2A,after_min_heavy_dist_A,after_arg337_polar_min_A,after_glu551_polar_min_A,after_cys377_sg_to_ligC_min_A
+BC_CA_06,0.18,0,2.385,3.262,4.976,3.993,1,2.126,3.085,4.7,3.901
+BC_Ind_iPr_04,0.044,0,2.386,5.951,3.462,2.696,3,0.703,7.081,2.401,2.597
+BC_Ind_03,0.006,0,2.345,7.037,4.428,3.246,0,2.397,7.513,4.789,3.127

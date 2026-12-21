@@ -1,0 +1,17 @@
+{
+  "PropertyTable": {
+    "Properties": [
+      {
+        "CID": 65576,
+        "MolecularWeight": "415.7",
+        "ConnectivitySMILES": "CC1CCC2(C(C3C(O2)CC4C3(CCC5C4CCC6C5(CCC(C6)O)C)C)C)NC1",
+        "XLogP": 6.2,
+        "TPSA": 41.5,
+        "HBondDonorCount": 2,
+        "HBondAcceptorCount": 3,
+        "RotatableBondCount": 0,
+        "Title": "Tomatidine"
+      }
+    ]
+  }
+}

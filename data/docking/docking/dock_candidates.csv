@@ -1,0 +1,13 @@
+compound_id,CID,SMILES
+Kinetin,3830,Cn1cnc2c(NCc3ccco3)ncnc21
+Urolithin_A,5488186,O=c1oc2cc(O)ccc2c2ccc(O)cc12
+Urolithin_B,5380406,O=c1oc2cc(O)ccc2c2ccccc12
+Urolithin_B_Me,682195,COc1ccc2c(c1)oc(=O)c1ccccc21
+Pterostilbene,5281727,COc1cc(/C=C/c2ccc(O)cc2)cc(OC)c1
+Pinostilbene,5473050,COc1cc(O)cc(/C=C/c2ccc(O)cc2)c1
+BAP,62389,Nc1ncnc2c1ncn2Cc1ccccc1
+N9Me_Kinetin,221107,Cn1cnc2c(NCc3ccco3)ncnc21
+2Cl_Kinetin,5037694,Clc1nc(NCc2ccco2)c2nc[nH]c2n1
+Chrysin,5281607,O=c1cc(-c2ccccc2)oc2cc(O)cc(O)c12
+Tangeretin,68077,COc1ccc(-c2cc(=O)c3c(OC)c(OC)c(OC)c(OC)c3o2)cc1
+Nobiletin,72344,COc1ccc(-c2cc(=O)c3c(OC)c(OC)c(OC)c(OC)c3o2)cc1OC

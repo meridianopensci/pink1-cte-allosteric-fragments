@@ -1,0 +1,21 @@
+{
+  "identifiers": {
+    "IdentifierList": {
+      "CID": [
+        3830
+      ]
+    }
+  },
+  "properties": {
+    "PropertyTable": {
+      "Properties": [
+        {
+          "CID": 3830,
+          "SMILES": "C1=COC(=C1)CNC2=NC=NC3=C2NC=N3",
+          "ConnectivitySMILES": "C1=COC(=C1)CNC2=NC=NC3=C2NC=N3",
+          "InChIKey": "QANMHLXAZMSUEX-UHFFFAOYSA-N"
+        }
+      ]
+    }
+  }
+}

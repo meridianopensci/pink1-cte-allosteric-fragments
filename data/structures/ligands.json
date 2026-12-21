@@ -1,0 +1,22 @@
+{
+  "CID_5396150": {
+    "smiles": "Oc1cc(O)c2c(c1)oc(=O)c1ccccc12",
+    "pose_pdb": "data/structures/poses/CID_5396150_cte.pdb"
+  },
+  "CID_13698516": {
+    "smiles": "CC(C)n1cnc2c(NCc3ccco3)ncnc21",
+    "pose_pdb": "data/structures/poses/CID_13698516_cte.pdb"
+  },
+  "BC_Ind_N9": {
+    "smiles": "O=c1oc2cc3[nH]ncc3cc2c2ccncc12",
+    "pose_pdb": "data/structures/poses/BC_Ind_N9_cte.pdb"
+  },
+  "BC_ImPy_N9": {
+    "smiles": "O=c1oc2cc3nccn3cc2c2ccncc12",
+    "pose_pdb": "data/structures/poses/BC_ImPy_N9_cte.pdb"
+  },
+  "Urolithin_A": {
+    "smiles": "Oc1ccc2c(c1)oc(=O)c1cc(O)ccc12",
+    "pose_pdb": "data/structures/poses/Urolithin_A_cte.pdb"
+  }
+}

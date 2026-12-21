@@ -1,0 +1,97 @@
+{
+  "CID_5396150": {
+    "before": {
+      "clashes_lt_2.2A": 0,
+      "clash_pairs": [],
+      "arg337_polar_min_A": 2.803,
+      "glu551_polar_min_A": 3.438,
+      "cys377_sg_to_ligC_min_A": 3.531,
+      "trp512_indole_min_A": 6.259
+    },
+    "after": {
+      "clashes_lt_2.2A": 0,
+      "clash_pairs": [],
+      "arg337_polar_min_A": 2.842,
+      "glu551_polar_min_A": 3.576,
+      "cys377_sg_to_ligC_min_A": 4.444,
+      "trp512_indole_min_A": 5.532
+    },
+    "lig_rmsd_A": 0.757
+  },
+  "BC_Ind_N9": {
+    "before": {
+      "clashes_lt_2.2A": 0,
+      "clash_pairs": [],
+      "arg337_polar_min_A": 6.733,
+      "glu551_polar_min_A": 4.585,
+      "cys377_sg_to_ligC_min_A": 3.277,
+      "trp512_indole_min_A": 6.83
+    },
+    "after": {
+      "clashes_lt_2.2A": 0,
+      "clash_pairs": [],
+      "arg337_polar_min_A": 6.015,
+      "glu551_polar_min_A": 4.94,
+      "cys377_sg_to_ligC_min_A": 4.674,
+      "trp512_indole_min_A": 7.026
+    },
+    "lig_rmsd_A": 1.251
+  },
+  "BC_ImPy_N9": {
+    "before": {
+      "clashes_lt_2.2A": 0,
+      "clash_pairs": [],
+      "arg337_polar_min_A": 5.369,
+      "glu551_polar_min_A": 3.198,
+      "cys377_sg_to_ligC_min_A": 3.877,
+      "trp512_indole_min_A": 6.16
+    },
+    "after": {
+      "clashes_lt_2.2A": 0,
+      "clash_pairs": [],
+      "arg337_polar_min_A": 5.183,
+      "glu551_polar_min_A": 3.53,
+      "cys377_sg_to_ligC_min_A": 4.068,
+      "trp512_indole_min_A": 6.98
+    },
+    "lig_rmsd_A": 0.991
+  },
+  "Urolithin_A": {
+    "before": {
+      "clashes_lt_2.2A": 0,
+      "clash_pairs": [],
+      "arg337_polar_min_A": 3.13,
+      "glu551_polar_min_A": 3.085,
+      "cys377_sg_to_ligC_min_A": 3.418,
+      "trp512_indole_min_A": 4.487
+    },
+    "after": {
+      "clashes_lt_2.2A": 0,
+      "clash_pairs": [],
+      "arg337_polar_min_A": 2.888,
+      "glu551_polar_min_A": 4.078,
+      "cys377_sg_to_ligC_min_A": 4.36,
+      "trp512_indole_min_A": 4.402
+    },
+    "lig_rmsd_A": 0.929
+  },
+  "CID_13698516": {
+    "before": {
+      "clashes_lt_2.2A": 0,
+      "clash_pairs": [],
+      "arg337_polar_min_A": 2.798,
+      "glu551_polar_min_A": 2.891,
+      "cys377_sg_to_ligC_min_A": 5.305,
+      "trp512_indole_min_A": 6.372
+    },
+    "after": {
+      "clashes_lt_2.2A": 0,
+      "clash_pairs": [],
+      "arg337_polar_min_A": 4.058,
+      "glu551_polar_min_A": 3.686,
+      "cys377_sg_to_ligC_min_A": 5.18,
+      "trp512_indole_min_A": 6.683
+    },
+    "lig_rmsd_A": 1.354
+  }
+}

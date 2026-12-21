@@ -1,0 +1,17 @@
+{
+  "PropertyTable": {
+    "Properties": [
+      {
+        "CID": 122724,
+        "MolecularWeight": "450.6",
+        "ConnectivitySMILES": "CC1=C(C(=O)C=C2C1=CC=C3C2(CCC4(C3(CCC5(C4CC(CC5)(C)C(=O)O)C)C)C)C)O",
+        "XLogP": 5.9,
+        "TPSA": 74.6,
+        "HBondDonorCount": 2,
+        "HBondAcceptorCount": 4,
+        "RotatableBondCount": 1,
+        "Title": "Celastrol"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "PropertyTable": {
+    "Properties": [
+      {
+        "CID": 2353,
+        "MolecularWeight": "336.4",
+        "ConnectivitySMILES": "COC1=C(C2=C[N+]3=C(C=C2C=C1)C4=CC5=C(C=C4CC3)OCO5)OC",
+        "XLogP": 3.6,
+        "TPSA": 40.8,
+        "HBondDonorCount": 0,
+        "HBondAcceptorCount": 4,
+        "RotatableBondCount": 2,
+        "Title": "Berberine"
+      }
+    ]
+  }
+}

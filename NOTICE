@@ -1,0 +1,14 @@
+Third-party database snapshots in `data/` retain their upstream licenses:
+- Google DeepMind / EMBL-EBI AlphaFold Protein Structure Database (`data/structures/`, including copies trimmed to residues `115–581` in `PINK1_115_581.pdb` and `pink1_115_581.fasta`) & The UniProt Consortium (`data/uniprot/` and `data/docking/ser495/pink1_orthologs.fasta`): CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+- PubChem, ClinVar, Open Targets & RCSB PDB (`data/structures/experimental/`): CC0 / Public Domain (https://creativecommons.org/publicdomain/zero/1.0/; RCSB PDB Usage Policy)
+- PubMed PMIDs/citations and target-triage/promoter/exon summaries in `docs/` (Reports 01 and 03: `docs/PINK1_Phytonutrient_Analysis_Report.md` Sections 2–4 and `docs/PINK1_Ser495_Switch_Hypothesis_Report.md` Section 3) reference upstream queries to PubMed (PMIDs only; abstracts remain under publisher copyright), ChEMBL (CC-BY-SA-3.0), AlphaFold Kinome (CC-BY-NC-4.0), and AlphaGenome (non-commercial research terms prohibiting commercial use, training other ML models, and clinical/diagnostic use); raw snapshots are not redistributed, and derived summary values in Reports 01 and 03 remain governed by their respective upstream non-commercial/share-alike terms rather than CC-BY-4.0 or MIT.
+
+Any third-party datasets, models, tools, or platforms included or referenced in
+this repository that are not explicitly listed above remain subject to their
+respective original upstream licenses and terms of use.
+
+Disclaimer: All materials, computational models, and candidate scaffolds in this
+repository are provided strictly for academic and preclinical research purposes
+only and do not constitute medical, diagnostic, or clinical advice. All views,
+models, and analyses are those of the contributors and do not imply endorsement
+by, or affiliation with, any upstream database, software, or model provider.

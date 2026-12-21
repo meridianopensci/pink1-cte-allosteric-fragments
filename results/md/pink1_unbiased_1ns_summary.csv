@@ -1,0 +1,4 @@
+ligand,n_frames,lig_heavy_rmsd_mean_A,pocket_aligned_lig_rmsd_mean_A,lig_com_rmsd_mean_A,cte_ca_rmsd_mean_A,pocket_com_dist_mean_A,pocket_retained_pct_lt8A,ARG337_mean_A,ARG337_pct_lt3p5,GLU551_mean_A,GLU551_pct_lt3p5,GLU551_bridge_pct_lt5p5,CYS377_SG_mean_A
+BC_Ind_N9,100,2.02,1.61,1.62,1.43,5.55,100.0,6.23,0.0,4.82,0.0,94.0,4.7
+CID_5396150,100,1.26,1.16,0.9,1.22,3.72,100.0,3.27,69.0,5.11,1.0,60.0,4.2
+Urolithin_A,100,1.44,1.55,0.82,1.14,4.11,100.0,3.29,81.0,4.72,7.0,94.0,3.74

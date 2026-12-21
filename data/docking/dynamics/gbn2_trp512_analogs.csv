@@ -1,0 +1,13 @@
+Name,Parent,Core_Type,TRP512_Vector,lig_rmsd_A,before_clashes,after_clashes,before_arg337_A,after_arg337_A,before_glu551_A,after_glu551_A,after_cys377_sg_A,before_trp512_indole_A,after_trp512_indole_A,TRP512_lt_4A,GBn2_PE_kJ_mol_UNCALIBRATED
+BC_Ind_Lac_C3_cPr,BC_Ind_N9,Aza-phenanthridinone (lactam),Indazole C3-cyclopropyl (N5-NH),0.517,0,0,3.65,4.19,3.347,4.328,3.972,6.565,6.593,False,-75446.7
+BC_Ind_Lac_C3_CH2cPr,BC_Ind_N9,Aza-phenanthridinone (lactam),Indazole C3-cyclopropylmethyl (N5-NH),0.939,0,0,3.992,4.371,3.903,5.524,3.928,7.266,7.323,False,-75479.6
+BC_Ind_Lac_C3_Oxet,BC_Ind_N9,Aza-phenanthridinone (lactam),Indazole C3-(oxetan-3-yl) (N5-NH),0.845,0,0,3.979,4.311,3.532,4.463,3.83,6.948,7.331,False,-75571.4
+BC_Ind_Lac_C3_THP,BC_Ind_N9,Aza-phenanthridinone (lactam),Indazole C3-(THP-4-yl) (N5-NH),0.563,0,0,3.999,3.83,3.892,4.596,4.41,7.257,7.698,False,-75413.8
+BC_Ind_NMeLac_C3_THP,BC_Ind_N9,N5-Me-aza-phenanthridinone (lactam),Indazole C3-(THP-4-yl) (N5-Me),0.461,0,0,3.109,2.89,3.927,4.246,4.826,6.255,6.048,False,-75473.4
+BC_Ind_NMeLac_C3_AcPip,BC_Ind_N9,N5-Me-aza-phenanthridinone (lactam),Indazole C3-(N-Ac-piperidin-4-yl) (N5-Me),0.82,0,0,5.72,5.057,5.112,4.715,4.455,7.779,7.842,False,-75650.6
+BC_ImPy_Lac_C2_cPr,BC_ImPy_N9,ImPy-aza-phenanthridinone (lactam),ImPy C2-cyclopropyl (N5-NH),0.496,0,0,3.121,2.863,3.044,3.787,4.413,5.841,5.89,False,-75419.7
+BC_ImPy_Lac_C2_THP,BC_ImPy_N9,ImPy-aza-phenanthridinone (lactam),ImPy C2-(THP-4-yl) (N5-NH),0.489,0,0,3.065,2.897,3.136,3.822,4.453,5.953,5.917,False,-75551.0
+BC_ImPy_NMeLac_C3_MorphCO,BC_ImPy_N9,N5-Me-ImPy-aza-phenanthridinone (lactam),ImPy C3-(morpholino-4-carbonyl) (N5-Me),0.686,0,0,3.169,3.639,4.056,4.43,4.623,7.189,7.422,False,-75552.8
+CID5396150_Lac_C8_THP,CID_5396150,"1,3-DiOH-phenanthridinone (lactam)",Distal C8-(THP-4-yl) (N5-NH),0.609,0,0,4.474,4.266,2.909,3.253,4.829,6.786,6.64,False,-75594.1
+BC_Ind_Chr_CH2cPr,BC_Ind_N9,Ring-truncated chromone hop,C2-cyclopropylmethyl,0.517,0,0,4.534,4.401,6.11,6.59,3.864,7.302,7.642,False,-75225.0
+CID5396150_Chr_THP,CID_5396150,Ring-truncated chromone hop,C2-(THP-4-yl),0.729,0,0,3.369,3.525,2.846,3.305,4.941,6.015,5.94,False,-75490.5

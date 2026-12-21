@@ -1,0 +1,13 @@
+Name,Parent,Core_Type,TRP512_Vector,Vina_CTE_kcal,Vina_ATP_kcal,Vina_ddG_kcal,Vina_9EII_CTE_kcal
+BC_Ind_Lac_C3_cPr,BC_Ind_N9,Aza-phenanthridinone (lactam),Indazole C3-cyclopropyl (N5-NH),-6.408,-8.544,2.136,-5.861
+BC_Ind_Lac_C3_CH2cPr,BC_Ind_N9,Aza-phenanthridinone (lactam),Indazole C3-cyclopropylmethyl (N5-NH),-6.544,-8.592,2.048,-6.115
+BC_Ind_Lac_C3_Oxet,BC_Ind_N9,Aza-phenanthridinone (lactam),Indazole C3-(oxetan-3-yl) (N5-NH),-6.688,-8.82,2.132,-6.036
+BC_Ind_Lac_C3_THP,BC_Ind_N9,Aza-phenanthridinone (lactam),Indazole C3-(THP-4-yl) (N5-NH),-7.076,-8.837,1.761,-6.553
+BC_Ind_NMeLac_C3_THP,BC_Ind_N9,N5-Me-aza-phenanthridinone (lactam),Indazole C3-(THP-4-yl) (N5-Me),-6.882,-8.567,1.685,-6.361
+BC_Ind_NMeLac_C3_AcPip,BC_Ind_N9,N5-Me-aza-phenanthridinone (lactam),Indazole C3-(N-Ac-piperidin-4-yl) (N5-Me),-7.16,-9.819,2.659,-6.588
+BC_ImPy_Lac_C2_cPr,BC_ImPy_N9,ImPy-aza-phenanthridinone (lactam),ImPy C2-cyclopropyl (N5-NH),-6.266,-8.346,2.08,-5.84
+BC_ImPy_Lac_C2_THP,BC_ImPy_N9,ImPy-aza-phenanthridinone (lactam),ImPy C2-(THP-4-yl) (N5-NH),-6.946,-8.571,1.625,-6.173
+BC_ImPy_NMeLac_C3_MorphCO,BC_ImPy_N9,N5-Me-ImPy-aza-phenanthridinone (lactam),ImPy C3-(morpholino-4-carbonyl) (N5-Me),-6.295,-9.122,2.827,-6.038
+CID5396150_Lac_C8_THP,CID_5396150,"1,3-DiOH-phenanthridinone (lactam)",Distal C8-(THP-4-yl) (N5-NH),-6.938,-9.005,2.067,-6.041
+BC_Ind_Chr_CH2cPr,BC_Ind_N9,Ring-truncated chromone hop,C2-cyclopropylmethyl,-5.662,-8.026,2.364,-5.498
+CID5396150_Chr_THP,CID_5396150,Ring-truncated chromone hop,C2-(THP-4-yl),-5.643,-7.831,2.188,-5.668
