@@ -4,6 +4,7 @@ title: "In Silico Discovery of Candidate Aza-Benzocoumarin–Indazole Molecular 
 version: "1.0.0"
 date-released: "2026-12-18"
 type: software
+repository-code: "https://github.com/meridianopensci/pink1-cte-allosteric-fragments"
 authors:
   - family-names: "Coyle"
     given-names: "Albert"
