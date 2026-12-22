@@ -1,8 +1,8 @@
 {
-  "title": "In Silico Discovery of Candidate Aza-Benzocoumarin–Indazole Molecular Glues Targeting the CTE–C-Lobe Interface of Human PINK1",
+  "title": "In Silico Discovery of Candidate Aza-Benzocoumarin–Indazole CTE-Groove Fragments Targeting the CTE–C-Lobe Interface of Human PINK1",
   "upload_type": "software",
-  "version": "1.0.0",
-  "publication_date": "2026-12-18",
+  "version": "1.0.1",
+  "publication_date": "2026-12-22",
   "license": "MIT",
   "creators": [
     {
@@ -15,7 +15,7 @@
     "mitophagy",
     "neurodegeneration",
     "kinase",
-    "molecular glue",
+    "fragment-based drug discovery",
     "allosteric modulator",
     "drug discovery",
     "structure-based drug design",
@@ -25,6 +25,6 @@
     "computational chemistry",
     "open science"
   ],
-  "description": "Open-source computational discovery and multi-modal evaluation of candidate fragment-sized allosteric molecular glues targeting the 1,954 Å³ C-terminal extension (CTE)–C-lobe regulatory groove of human PINK1 (residues 115–581, UniProt Q9BXM7). Includes experimental human PINK1 cryo-EM groove conservation (9EIH–9KQN), 5-seed consensus docking, MMFF94s and OpenMM GBn2 implicit-solvent pocket relaxation (residues 115–581; BC_Ind_N9, BC_ImPy_N9, CID_5396150, Urolithin_A, CID_13698516), calibrated PDBFixer pH 7.4 + Meeko + AutoDock Vina 1.2.5 orthogonal docking (AF-Q9BXM7-F1 and superposed 9EII Chain B) with like-for-like parent Vina GBn2 coarse geometry-QC baseline (gbn2_vina_parents.csv), 12-analog TRP512-vector Vina/GBn2 screening, and a 9-species extended C2/C3/C8 + dimorphite_dl protonation follow-up, Schur-complement normalized ANM/GNM benchmarks (WT, Leu539Phe, Arg492Gln), explicit-water OpenMM GPU Steered MD (5 ligands) and 1.0 ns unbiased NPT MD, blind Boltz-2 co-folding (30 diffusion samples), PyMOL sessions, and a Suggested Wet-Lab Validation Guide.",
+  "description": "Open-source computational discovery and multi-modal evaluation of candidate CTE-groove fragments targeting the 1,954 Å³ C-terminal extension (CTE)–C-lobe regulatory groove of human PINK1 (residues 115–581, UniProt Q9BXM7). Includes experimental human PINK1 cryo-EM groove conservation (9EIH–9KQN), 5-seed consensus docking, MMFF94s and OpenMM GBn2 implicit-solvent pocket relaxation (residues 115–581; BC_Ind_N9, BC_ImPy_N9, CID_5396150, Urolithin_A, CID_13698516), calibrated PDBFixer pH 7.4 + Meeko + AutoDock Vina 1.2.5 orthogonal docking (AF-Q9BXM7-F1 and superposed 9EII Chain B) with like-for-like parent Vina GBn2 coarse geometry-QC baseline (gbn2_vina_parents.csv), 12-analog TRP512-vector Vina/GBn2 screening, and a 9-species extended C2/C3/C8 + dimorphite_dl protonation follow-up, Schur-complement normalized ANM/GNM benchmarks (WT, Leu539Phe, Arg492Gln), explicit-water OpenMM GPU Steered MD (5 ligands) and 1.0 ns unbiased NPT MD, blind Boltz-2 co-folding (30 diffusion samples), PyMOL sessions, and a Suggested Wet-Lab Validation Guide.",
   "notes": "Original code and notebooks are licensed under MIT; original documentation, figures, models, and datasets are licensed under CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/; establishing defensive open prior art for novel scaffolds, not a Freedom-to-Operate clearance). Upstream third-party data retain their original licenses: Google DeepMind / EMBL-EBI AlphaFold DB (including 115–581 trimmed files) & The UniProt Consortium (including pink1_orthologs.fasta) (CC-BY-4.0: https://creativecommons.org/licenses/by/4.0/) and PubChem/ClinVar/Open Targets/RCSB PDB (CC0 / Public Domain: https://creativecommons.org/publicdomain/zero/1.0/). Derived summary values in Reports 01 and 03 referencing non-redistributed ChEMBL (CC-BY-SA-3.0), AlphaFold Kinome (CC-BY-NC-4.0), and AlphaGenome (non-commercial research terms prohibiting commercial use, training other ML models, and clinical/diagnostic use) remain governed by those upstream terms rather than CC-BY-4.0 or MIT."
 }

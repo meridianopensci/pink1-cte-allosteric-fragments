@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this repository, please cite it as below."
-title: "In Silico Discovery of Candidate Aza-Benzocoumarin–Indazole Molecular Glues Targeting the CTE–C-Lobe Interface of Human PINK1"
-version: "1.0.0"
-date-released: "2026-12-18"
+title: "In Silico Discovery of Candidate Aza-Benzocoumarin–Indazole CTE-Groove Fragments Targeting the CTE–C-Lobe Interface of Human PINK1"
+version: "1.0.1"
+date-released: "2026-12-22"
 type: software
 repository-code: "https://github.com/meridianopensci/pink1-cte-allosteric-fragments"
 doi: "10.5281/zenodo.25489393"
@@ -18,7 +18,7 @@ keywords:
   - mitophagy
   - neurodegeneration
   - kinase
-  - molecular glue
+  - fragment-based drug discovery
   - allosteric modulator
   - drug discovery
   - structure-based drug design
