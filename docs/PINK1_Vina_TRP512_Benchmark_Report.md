@@ -2,6 +2,8 @@
 
 **Date:** 2026-12-18 | **Scripts:** [`run_vina_benchmark.py`](../scripts/run_vina_benchmark.py), [`enumerate_trp512_analogs.py`](../scripts/enumerate_trp512_analogs.py), [`relax_trp512_gbn2.py`](../scripts/relax_trp512_gbn2.py)
 
+> **Supersession Note (v1.1.0):** Legacy `v1.0.1` tables and CSVs below are preserved unchanged for historical reproducibility. [Report 16](PINK1_Ensemble_Docking_Strain_HBond_Report.md) partially supersedes two findings here: `BC_Ind_N9` (`9EII_B = -6.040 kcal/mol`) escapes onto the exterior `SER510` shelf in `8/8` cryo-EM Mode-1 runs (`0/8` upper latch), and single-conformer twist-boat `BC_ImPy_Lac_C2_THP` (`-6.946 kcal/mol`, `Vina_ddG = +1.625`) is replaced by its aqueous equatorial THP chair (`-6.731 kcal/mol`, `ddG_apo = +2.863`, `9EII_B` `-6.372`).
+
 ---
 
 ## 1. Orthogonal Vina 1.2.5 Benchmark (6-Ligand Panel)
