@@ -35,7 +35,7 @@ Local spring attenuation (`gamma = 0.25`) at `539` (`Leu539Phe`, the primary des
 
 ## Appendix: Legacy / Superseded Calculations
 
-> **Unnormalized Mutant Rescue NMA (`17–18` heavy-atom ligand nodes at `gamma = 1.0`, unreduced composite Hessian):** Retained for historical provenance only; Schur-reduced `Unnorm_Heavy_Artifact = ~9.1–9.3%` pure node-density inflation, and true normalized damping collapses to decoy baseline (`1.4%–1.6%`, Section 2).
+> **Unnormalized Mutant Rescue NMA (`17–18` heavy-atom ligand nodes at `gamma = 1.0`, unreduced composite Hessian):** Retained for historical provenance only; Schur-reduced `Unnorm_Heavy_Artifact = ~9.1–9.3%` pure node-density inflation, and true normalized damping collapses to decoy baseline (`1.4%–1.6%`, Section 2). The legacy inflated `anm_rescue_pct` column (`> 3,700%` ratio caused by heavy-atom node-density inflation) was removed from `scripts/run_isosteres_and_rescue.py` and `mutant_rescue_nma.csv`.
 
 | Background | Ligand | CTE GNM MSF (Top 10) | CTE ANM MSF (Top 20) | ANM vs. WT Apo (%) |
 | :--- | :--- | :---: | :---: | :---: |

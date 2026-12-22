@@ -114,6 +114,242 @@ def dock_pocket(conf_list, lig_polar, lig_hydro, rotb, pkt):
     return dg, nhb, nhy, ncl, best_xyz, hb_res
 
 
+# --- Opt-in Strict Donor/Acceptor + H-Bond Angle Filter (v1.0.1) ---
+# Legacy dock_pocket() above is intentionally left unchanged for v1.0.0 CSV reproducibility.
+def get_hbond_donors_acceptors(mol_h):
+    """Identify N/O H-bond donor (donor_idx, h_idx) pairs and acceptor heavy-atom indices.
+
+    Requires an RDKit molecule with explicit hydrogens and 3D coordinates.
+    """
+    donor_atoms = {
+        m[0] for m in mol_h.GetSubstructMatches(Lipinski.HDonorSmarts)
+        if mol_h.GetAtomWithIdx(m[0]).GetSymbol().upper() in ("N", "O")
+    }
+    donor_h_pairs = []
+    for d_idx in sorted(donor_atoms):
+        atom = mol_h.GetAtomWithIdx(d_idx)
+        for nb in atom.GetNeighbors():
+            if nb.GetSymbol() == "H":
+                donor_h_pairs.append((d_idx, nb.GetIdx()))
+    acceptor_indices = sorted({
+        m[0] for m in mol_h.GetSubstructMatches(Lipinski.HAcceptorSmarts)
+        if mol_h.GetAtomWithIdx(m[0]).GetSymbol().upper() in ("N", "O")
+    })
+    return donor_h_pairs, acceptor_indices
+
+
+def _dha_angle_deg(d_xyz, h_xyz, a_xyz):
+    v1 = d_xyz - h_xyz
+    v2 = a_xyz - h_xyz
+    n1, n2 = np.linalg.norm(v1), np.linalg.norm(v2)
+    if n1 < 1e-6 or n2 < 1e-6:
+        return 0.0
+    cos_val = float(np.clip(np.dot(v1, v2) / (n1 * n2), -1.0, 1.0))
+    return float(np.degrees(np.arccos(cos_val)))
+
+
+def _protonate_protein_ph74(prot_raw):
+    """Apply physiological pH 7.4 sidechain formal charges before adding explicit hydrogens."""
+    prot_mol = Chem.RWMol(prot_raw)
+    for atom in prot_mol.GetAtoms():
+        info = atom.GetPDBResidueInfo()
+        if not info:
+            continue
+        rname = info.GetResidueName().strip().upper()
+        aname = info.GetName().strip().upper()
+        # Deprotonated carboxylates: ASP OD1/OD2, GLU OE1/OE2
+        if (rname == "ASP" and aname in ("OD1", "OD2")) or (rname == "GLU" and aname in ("OE1", "OE2")):
+            if atom.GetDegree() == 1 and atom.GetBonds()[0].GetBondTypeAsDouble() == 1.0:
+                atom.SetFormalCharge(-1)
+        # Protonated guanidinium: ARG NH1/NH2
+        elif rname == "ARG" and aname in ("NH1", "NH2"):
+            if atom.GetDegree() == 1 and atom.GetBonds()[0].GetBondTypeAsDouble() == 2.0:
+                atom.SetFormalCharge(1)
+        # Protonated lysine amine: LYS NZ
+        elif rname == "LYS" and aname == "NZ":
+            if atom.GetFormalCharge() == 0 and sum(1 for nb in atom.GetNeighbors() if nb.GetSymbol() != "H") == 1:
+                atom.SetFormalCharge(1)
+    prot_mol = prot_mol.GetMol()
+    Chem.SanitizeMol(prot_mol)
+    return Chem.AddHs(prot_mol, addCoords=True)
+
+
+def get_protein_hbond_donors_acceptors(prot_mol_h):
+    """Identify protein N/O H-bond donor (donor_idx, h_idx) pairs and acceptor indices under pH 7.4 rules.
+
+    Excludes severed peptide-slice termini by requiring intact adjacent heavy-atom bonds on backbone N/O.
+    """
+    acceptor_only_sc = {
+        ("ASP", "OD1"), ("ASP", "OD2"),
+        ("GLU", "OE1"), ("GLU", "OE2"),
+        ("ASN", "OD1"), ("GLN", "OE1"),
+    }
+    donor_only_sc = {
+        ("ARG", "NE"), ("ARG", "NH1"), ("ARG", "NH2"),
+        ("LYS", "NZ"),
+        ("TRP", "NE1"),
+        ("ASN", "ND2"), ("GLN", "NE2"),
+    }
+    dual_oh_sc = {
+        ("SER", "OG"), ("THR", "OG1"), ("TYR", "OH"),
+    }
+    his_res = {"HIS", "HID", "HIE", "HIP"}
+
+    donor_h_pairs = []
+    acceptor_indices = []
+    for atom in prot_mol_h.GetAtoms():
+        if atom.GetSymbol().upper() not in ("N", "O"):
+            continue
+        info = atom.GetPDBResidueInfo()
+        if not info:
+            continue
+        rname = info.GetResidueName().strip().upper()
+        aname = info.GetName().strip().upper()
+        if aname == "OXT":
+            continue
+        h_nbs = [nb.GetIdx() for nb in atom.GetNeighbors() if nb.GetSymbol() == "H"]
+        heavy_nbs = [nb for nb in atom.GetNeighbors() if nb.GetSymbol() != "H"]
+
+        # Backbone amide N: donor only if intact peptide bond (C(r-1)-N(r)-CA(r)) and not PRO
+        if aname == "N":
+            if rname != "PRO" and len(heavy_nbs) >= 2:
+                for h_idx in h_nbs:
+                    donor_h_pairs.append((atom.GetIdx(), h_idx))
+            continue
+
+        # Backbone carbonyl O: acceptor only if bonded carbonyl C has intact peptide bond (>= 2 heavy neighbors)
+        if aname == "O":
+            if len(heavy_nbs) == 1 and heavy_nbs[0].GetSymbol().upper() == "C":
+                c_heavy = sum(1 for nb in heavy_nbs[0].GetNeighbors() if nb.GetSymbol() != "H")
+                if c_heavy >= 3:  # CA, O, and N(r+1)
+                    acceptor_indices.append(atom.GetIdx())
+            continue
+
+        # Sidechain rules at pH 7.4
+        key = (rname, aname)
+        if key in acceptor_only_sc:
+            acceptor_indices.append(atom.GetIdx())
+        elif key in donor_only_sc:
+            for h_idx in h_nbs:
+                donor_h_pairs.append((atom.GetIdx(), h_idx))
+        elif key in dual_oh_sc:
+            acceptor_indices.append(atom.GetIdx())
+            for h_idx in h_nbs:
+                donor_h_pairs.append((atom.GetIdx(), h_idx))
+        elif rname in his_res and aname in ("ND1", "NE2"):
+            if h_nbs:
+                for h_idx in h_nbs:
+                    donor_h_pairs.append((atom.GetIdx(), h_idx))
+            elif atom.GetFormalCharge() <= 0:
+                acceptor_indices.append(atom.GetIdx())
+
+    return donor_h_pairs, sorted(set(acceptor_indices))
+
+
+def find_strict_hbonds(prot_mol_h, lig_mol_h, dist_min=2.45, dist_max=3.55, min_angle_deg=120.0):
+    """Evaluate directional donor-H...acceptor H-bonds between protonated protein and ligand (pH 7.4 protein rules)."""
+    p_donors, p_acceptors = get_protein_hbond_donors_acceptors(prot_mol_h)
+    l_donors, l_acceptors = get_hbond_donors_acceptors(lig_mol_h)
+    cp = prot_mol_h.GetConformer()
+    cl = lig_mol_h.GetConformer()
+
+    def _pos(conf, idx):
+        p = conf.GetAtomPosition(idx)
+        return np.array([p.x, p.y, p.z], dtype=float)
+
+    def _prot_label(idx):
+        atom = prot_mol_h.GetAtomWithIdx(idx)
+        info = atom.GetPDBResidueInfo()
+        if info:
+            return f"{info.GetResidueName().strip()}{info.GetResidueNumber()}", info.GetName().strip()
+        return "UNK", atom.GetSymbol()
+
+    hits = []
+    # Protein donor -> Ligand acceptor
+    for d_idx, h_idx in p_donors:
+        d_xyz, h_xyz = _pos(cp, d_idx), _pos(cp, h_idx)
+        for a_idx in l_acceptors:
+            a_xyz = _pos(cl, a_idx)
+            d_da = float(np.linalg.norm(d_xyz - a_xyz))
+            if dist_min <= d_da <= dist_max:
+                ang = _dha_angle_deg(d_xyz, h_xyz, a_xyz)
+                if ang >= min_angle_deg:
+                    res_lbl, p_atom = _prot_label(d_idx)
+                    hits.append({
+                        "direction": "prot->lig",
+                        "res": res_lbl,
+                        "prot_atom": p_atom,
+                        "lig_atom_idx": int(a_idx),
+                        "lig_elem": lig_mol_h.GetAtomWithIdx(a_idx).GetSymbol().upper(),
+                        "dist_DA_A": round(d_da, 3),
+                        "angle_DHA_deg": round(ang, 1),
+                    })
+    # Ligand donor -> Protein acceptor
+    for d_idx, h_idx in l_donors:
+        d_xyz, h_xyz = _pos(cl, d_idx), _pos(cl, h_idx)
+        for a_idx in p_acceptors:
+            a_xyz = _pos(cp, a_idx)
+            d_da = float(np.linalg.norm(d_xyz - a_xyz))
+            if dist_min <= d_da <= dist_max:
+                ang = _dha_angle_deg(d_xyz, h_xyz, a_xyz)
+                if ang >= min_angle_deg:
+                    res_lbl, p_atom = _prot_label(a_idx)
+                    hits.append({
+                        "direction": "lig->prot",
+                        "res": res_lbl,
+                        "prot_atom": p_atom,
+                        "lig_atom_idx": int(d_idx),
+                        "lig_elem": lig_mol_h.GetAtomWithIdx(d_idx).GetSymbol().upper(),
+                        "dist_DA_A": round(d_da, 3),
+                        "angle_DHA_deg": round(ang, 1),
+                    })
+    hits.sort(key=lambda r: r["dist_DA_A"])
+    return hits
+
+
+def filter_pose_strict_hbonds(struct, mol_no_h, lig_xyz, dist_min=2.45, dist_max=3.55, min_angle_deg=120.0, pocket_radius=6.0):
+    """Opt-in post-docking strict H-bond check using local receptor pocket extraction + RDKit AddHs."""
+    lig_copy = Chem.Mol(mol_no_h)
+    if lig_copy.GetNumConformers() == 0:
+        conf = Chem.Conformer(lig_copy.GetNumAtoms())
+        lig_copy.AddConformer(conf, assignId=True)
+    else:
+        conf = lig_copy.GetConformer(0)
+    for i, (x, y, z) in enumerate(lig_xyz):
+        conf.SetAtomPosition(i, (float(x), float(y), float(z)))
+    lig_mol_h = Chem.AddHs(lig_copy, addCoords=True)
+
+    lig_coords = np.asarray(lig_xyz, dtype=float)
+    pocket_res = set()
+    for res in struct[0]["A"].get_residues():
+        for atom in res.get_atoms():
+            if np.min(np.linalg.norm(lig_coords - atom.get_coord(), axis=1)) <= pocket_radius:
+                pocket_res.add(res.id[1])
+                break
+    for r in (337, 375, 377, 512, 551):
+        pocket_res.add(r)
+    # Pad with +/-1 chain neighbors so backbone N/O atoms of pocket residues keep intact peptide bonds
+    chain_res = {res.id[1] for res in struct[0]["A"].get_residues()}
+    padded_res = set()
+    for r in pocket_res:
+        for nb in (r - 1, r, r + 1):
+            if nb in chain_res:
+                padded_res.add(nb)
+
+    pdb_io = PDBIO()
+    pdb_io.set_structure(struct)
+    buf = io.StringIO()
+    pdb_io.save(buf, PocketSelect(sorted(padded_res)))
+    prot_raw = Chem.MolFromPDBBlock(buf.getvalue(), removeHs=False, sanitize=True)
+    prot_mol_h = _protonate_protein_ph74(prot_raw)
+
+    strict_hb = find_strict_hbonds(
+        prot_mol_h, lig_mol_h, dist_min=dist_min, dist_max=dist_max, min_angle_deg=min_angle_deg
+    )
+    res_names = sorted({h["res"] for h in strict_hb})
+    return strict_hb, res_names
+
+
 def write_ligand_pdb(mol_no_h, xyz, out_path):
     mol_copy = Chem.Mol(mol_no_h)
     conf = mol_copy.GetConformer(0)

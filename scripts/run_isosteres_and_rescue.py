@@ -273,25 +273,20 @@ def main():
 
     rescue_rows = [{
         "Background": "WT", "Ligand": "Apo", "cte_gnm10_msf": round(wt_cte_gnm, 6),
-        "cte_anm20_msf": round(wt_cte_anm, 6), "anm_vs_wt_pct": 0.0, "anm_rescue_pct": np.nan,
+        "cte_anm20_msf": round(wt_cte_anm, 6), "anm_vs_wt_pct": 0.0,
     }]
 
     for bg, mres in [("Leu539Phe", 539), ("Arg492Gln", 492)]:
-        mut_g_apo, mut_a_apo = run_nma_weighted(ca_coords, n_prot, resnums, mut_res=mres, gamma_mut=0.25)
-        apo_cte_g, apo_cte_a = float(np.mean(mut_g_apo[cte_mask])), float(np.mean(mut_a_apo[cte_mask]))
-        excess_a = apo_cte_a - wt_cte_anm
         for lname, lxyz in lig_poses.items():
             coords = ca_coords if lxyz is None else np.vstack([ca_coords, lxyz])
             gm, am = run_nma_weighted(coords, n_prot, resnums, mut_res=mres, gamma_mut=0.25)
             cg, ca = float(np.mean(gm[cte_mask])), float(np.mean(am[cte_mask]))
-            rescue = np.nan if lname == "Apo" else round(100.0 * (apo_cte_a - ca) / excess_a, 1) if excess_a > 0 else np.nan
             rescue_rows.append({
                 "Background": bg,
                 "Ligand": lname,
                 "cte_gnm10_msf": round(cg, 6),
                 "cte_anm20_msf": round(ca, 6),
                 "anm_vs_wt_pct": round(100.0 * (ca - wt_cte_anm) / wt_cte_anm, 2),
-                "anm_rescue_pct": rescue,
             })
 
     res_df = pd.DataFrame(rescue_rows)

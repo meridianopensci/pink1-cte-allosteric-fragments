@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-17
 
-Structural comparison of `data/structures/AF-Q9BXM7-F1-model_v6.cif` (residues `115–581`) against six experimental human PINK1 cryo-EM structures from RCSB PDB (`scripts/validate_experimental_pdbs.py`, output in [`experimental_pink1_validation.csv`](../data/structures/experimental_pink1_validation.csv)). Entries `9EIH`, `9EII`, and `9EIJ` are published in Callegari et al., *Science* (2025), DOI `10.1126/science.adu6445`, [PMID 40080546](https://pubmed.ncbi.nlm.nih.gov/40080546/); `9KMR`, `9KOX`, and `9KQN` remain listed as `'To Be Published'` in RCSB PDB. Both complex and monomer Shrake-Rupley SASA values are computed in the same post-superposition coordinate frame.
+Structural comparison of `data/structures/AF-Q9BXM7-F1-model_v6.cif` (residues `115–581`) against six experimental human PINK1 cryo-EM structures from RCSB PDB (`scripts/validate_experimental_pdbs.py`, output in [`experimental_pink1_validation.csv`](../data/structures/experimental_pink1_validation.csv)). Entries `9EIH`, `9EII`, and `9EIJ` are published in Callegari et al., *Science* (2025), DOI `10.1126/science.adu6445`, [PMID 40080546](https://pubmed.ncbi.nlm.nih.gov/40080546/); `9KMR`, `9KOX`, and `9KQN` are published in Tian et al., *Nature Communications* 16, 10801 (2025), DOI `10.1038/s41467-025-65859-w`. Both complex and monomer Shrake-Rupley SASA values are computed in the same post-superposition coordinate frame.
 
 ---
 
@@ -27,4 +27,11 @@ AlphaFold `AF-Q9BXM7-F1` baseline pocket SASA across the 6 CTE–C-lobe groove r
 ## 2. Key Conclusions
 
 1. **Sub-Ångström Conservation in `9EIH`, `9EII`, and `9EIJ`:** Across four experimental chains (`9EIH` A/B, `9EII` B, `9EIJ` B), the global Cα RMSD (`1.36–1.44 Å`), pocket Cα RMSD (`0.66–0.81 Å`), and pocket all-heavy-atom RMSD (`1.32–1.47 Å`) closely match `AF-Q9BXM7-F1`. All six groove residues are present (`6/6`), `ARG337–GLU551` (`CZ–CD`) spans `5.01–5.45 Å`, and complex SASA equals monomer SASA (`332.1–341.6 Å²`, **`0.0%` packing occlusion**; nearest non-self chain `8.97–9.06 Å`). The `1,954 Å³` CTE–C-lobe groove is **open and experimentally conserved**.
-2. **State-Dependent Occlusion in `9KMR`, `9KOX`, and `9KQN`:** In these Hsp90/FKBP51/Cdc37 chaperone cryo-EM complexes, human PINK1 (`Chain C`) undergoes large-scale conformational remodeling (`Global Cα RMSD = 9.22–25.67 Å`, `Pocket Cα RMSD = 6.95–9.46 Å`) and direct steric packing against `Chain B` (`2.73–3.20 Å` minimum distance, **`20.1%–34.9%` SASA occlusion**). Consequently, candidate CTE–C-lobe glues would target the **open kinase–CTE conformation (`9EIH`/`9EII`/`9EIJ`)** rather than the `Chain B`-occluded complex state.
+2. **State-Dependent Occlusion in `9KMR`, `9KOX`, and `9KQN`:** In these Hsp90/FKBP51/Cdc37 chaperone cryo-EM complexes, human PINK1 (`Chain C`) undergoes large-scale conformational remodeling (`Global Cα RMSD = 9.22–25.67 Å`, `Pocket Cα RMSD = 6.95–9.46 Å`) and direct steric packing against `Chain B` (`2.73–3.20 Å` minimum distance, **`20.1%–34.9%` SASA occlusion**). Consequently, candidate CTE–C-lobe fragments would target the **open kinase–CTE conformation (`9EIH`/`9EII`/`9EIJ`)** rather than the `Chain B`-occluded complex state.
+
+---
+
+## 3. Related Experimental PINK1 Literature
+
+- **Reconstituted Human PINK1 Activation at the TOM Complex:** Raimi et al., *Science Advances* 10(23), eadn7191 (2024), DOI `10.1126/sciadv.adn7191`, [PMID 38848361](https://pubmed.ncbi.nlm.nih.gov/38848361/), characterizes human PINK1 assembly and activation on the TOM complex, consistent with the open kinase-CTE state resolved in `9EIH`/`9EII`/`9EIJ`.
+- **`Met318` Gatekeeper Steric Clash & KTP Re-evaluation:** Gan et al., *Science Advances* 10(3), eadj7408 (2024), DOI `10.1126/sciadv.adj7408`, [PMID 38241364](https://pubmed.ncbi.nlm.nih.gov/38241364/), shows that the `Met318` gatekeeper sterically clashes with kinetin triphosphate (`KTP`) in the PINK1 ATP pocket and revises the earlier KTP neosubstrate model, motivating exploration of non-ATP-cleft allosteric pockets.

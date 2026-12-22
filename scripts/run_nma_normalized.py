@@ -60,6 +60,26 @@ def make_shuffled_decoy(xyz, seed=42):
     return com + offset + rng.normal(0.0, 1.5, size=xyz.shape)
 
 
+def make_out_of_groove_decoy(xyz, ca_coords, resnums, anchor_res=148, outward_shift_A=5.0):
+    """Place a distal N-lobe surface decoy > 15 A from the CTE groove and CTE (512-581),
+    while still coupled to distal N-lobe CA nodes within 10/15 A."""
+    centered = xyz - xyz.mean(axis=0)
+    prot_com = ca_coords.mean(axis=0)
+    anchor_idx = int(np.where(resnums == anchor_res)[0][0])
+    out_vec = ca_coords[anchor_idx] - prot_com
+    out_vec = out_vec / np.linalg.norm(out_vec)
+    decoy = ca_coords[anchor_idx] + outward_shift_A * out_vec + centered
+    groove_mask = np.isin(resnums, [337, 341, 375, 377, 512, 551])
+    cte_mask = (resnums >= 512) & (resnums <= 581)
+    d_groove = float(cdist(decoy, ca_coords[groove_mask]).min())
+    d_cte = float(cdist(decoy, ca_coords[cte_mask]).min())
+    n_prot_10 = int(np.sum(cdist(decoy.mean(axis=0, keepdims=True), ca_coords) <= 10.0))
+    assert d_groove > 15.0, f"OutOfGroove_Decoy too close to CTE groove: {d_groove:.2f} A"
+    assert d_cte > 15.0, f"OutOfGroove_Decoy too close to CTE (512-581): {d_cte:.2f} A"
+    assert n_prot_10 >= 3, f"OutOfGroove_Decoy decoupled from protein surface (n10={n_prot_10})"
+    return decoy
+
+
 def build_gamma_matrix(coords, n_prot, resnums, mut_res=None, gamma_mut=0.25, gamma_lig_prot=1.0, gamma_lig_lig=1.0, cutoff=15.0):
     n = len(coords)
     dists = cdist(coords, coords)
@@ -164,6 +184,7 @@ def main():
         "Urolithin_A": load_ligand_heavy_coords(POSES_DIR / "Urolithin_A_cte.pdb"),
     }
     lig_raw["Shuffled_Decoy"] = make_shuffled_decoy(lig_raw["BC_Ind_N9"], seed=42)
+    lig_raw["OutOfGroove_Decoy"] = make_out_of_groove_decoy(lig_raw["BC_Ind_N9"], ca_coords, resnums)
 
     modes = [
         ("1bead_COM", lambda xyz: (xyz.mean(axis=0, keepdims=True), 1.0, 1.0)),
@@ -210,8 +231,8 @@ def main():
                     "Gamma_Lig_Prot": round(g_lp, 4),
                     "CTE_GNM10_MSF": round(cg, 6),
                     "CTE_ANM20_MSF": round(ca, 6),
-                    "GNM10_Damping_pct": round(100.0 * (apo_g_cte - cg) / apo_g_cte, 2),
-                    "ANM20_Damping_pct": round(100.0 * (apo_a_cte - ca) / apo_a_cte, 2),
+                    "GNM10_Damping_pct": round(100.0 * (apo_g_cte - cg) / apo_g_cte, 2) + 0.0,
+                    "ANM20_Damping_pct": round(100.0 * (apo_a_cte - ca) / apo_a_cte, 2) + 0.0,
                     "DCCM_512_402": round(float(dm[idx_512, idx_402]), 4),
                     "DCCM_512_362": round(float(dm[idx_512, idx_362]), 4),
                 })
